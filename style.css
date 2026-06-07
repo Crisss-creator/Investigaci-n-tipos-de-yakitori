@@ -1,0 +1,302 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f5ef;
+    color:#222;
+    line-height:1.7;
+}
+
+/* HERO */
+
+.hero{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:5rem;
+    font-family:'Noto Serif JP',serif;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.4rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#c1121f;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#990f18;
+}
+
+/* NAV */
+
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:18px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#c1121f;
+}
+
+/* SECCIONES */
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 40px;
+}
+
+section p{
+    margin-bottom:15px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#c1121f;
+    font-size:2.4rem;
+}
+
+/* GALERIA */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    display:block;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* TARJETAS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#c1121f;
+    margin-bottom:10px;
+}
+
+.card span{
+    display:block;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:0;
+}
+
+/* TIMELINE */
+
+.timeline{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.timeline-item{
+    background:white;
+    padding:25px;
+    border-left:6px solid #c1121f;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.timeline-item h3{
+    margin-bottom:10px;
+}
+
+/* FEATURE BINCHOTAN */
+
+.feature{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    max-width:1200px;
+    margin:auto;
+    padding:80px 40px;
+    flex-wrap:wrap;
+}
+
+.feature-image{
+    flex:1;
+    min-width:300px;
+}
+
+.feature-image img{
+    width:100%;
+    border-radius:20px;
+    display:block;
+}
+
+.feature-text{
+    flex:1;
+    min-width:300px;
+}
+
+.feature-text h2{
+    text-align:left;
+}
+
+/* ANALISIS */
+
+.analysis{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* REFERENCIAS */
+
+.references{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.references p{
+    margin-bottom:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1.1rem;
+    }
+
+    section{
+        padding:60px 20px;
+    }
+
+    .feature{
+        padding:60px 20px;
+    }
+
+    .feature-text h2{
+        text-align:center;
+    }
+
+}
